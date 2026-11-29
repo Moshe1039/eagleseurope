@@ -53,6 +53,7 @@ COUNTRIES = [
         "faq": [
             ("Can we book an exclusive private resort in Provence with a chef?", "Yes. Our Provence exclusive private resorts include a private chef, housekeeping, transfers and a host. Tell us the size of your group and we will match the house."),
             ("When is lavender season in Provence?", "Usually from late June to late July, depending on altitude and weather."),
+            ("How do we organise a multi-couple trip to France without arguing over who gets which bedroom?", "Easily: every Eagle's exclusive private resort in France is one all-inclusive price per person, not a price list per room, so there is no haggling over who pays more for the better bedroom. Each couple pays its own share directly, a deposit to confirm and the balance before arrival, so the organising couple never has to chase anyone for money."),
         ],
     },
     {
