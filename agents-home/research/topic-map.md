@@ -1015,4 +1015,6 @@ entire site.
   existing Italy FAQs (bedroom disputes, cost-chasing) transfer directly.
 - Suggested page type: new FAQ entry on the existing France page (bedroom/cost-dispute angle,
   same pattern as Italy's Tuscany and Puglia FAQs)
-- Status: not started
+- Status: **published** — checker-approved 2026-11-29, see
+  `drafts/pages/france-bedroom-cost-dispute-faq.md` and the `[PUBLISHED TO PRODUCTION]` commit
+  on `main` from today.
