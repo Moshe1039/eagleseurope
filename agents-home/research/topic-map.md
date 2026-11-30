@@ -1018,3 +1018,69 @@ entire site.
 - Status: **published** — checker-approved 2026-11-29, see
   `drafts/pages/france-bedroom-cost-dispute-faq.md` and the `[PUBLISHED TO PRODUCTION]` commit
   on `main` from today.
+
+## Spain: One Price for the Whole Group, Not a Price Per Room
+
+**Added (2026-11-30) by the keyword-researcher fallback pass** — the topic map's only
+`not started` entry (the leadership-retreat FAQ) is still blocked on a human call, now
+thirty-three days running since 2026-10-28, so this pass restocked fresh entries rather than
+re-attempting it a thirty-third time. This continues the organizer-pain-point FAQ pattern
+already shipped for Italy, Portugal, Greece and France.
+
+- Target audience: B2C
+- Why this topic: WebSearch on villa cost-splitting for group trips confirms the same pain point
+  again — Avantstay's own guidance ("How to assign bedrooms without drama") recommends a
+  percentage system where a primary suite might cover 30% of the rent against 20% for a standard
+  room, and separately advises writing the room/price assignment down before anyone books; Houfy
+  and Vrbo's newsroom survey both say "splitting" means different things to different groups and
+  needs to be agreed per-person, per-bedroom or per-night in advance. None of these are villa
+  operators, and no Mallorca/Ibiza/Andalusia/Costa Brava villa operator found (the same four
+  regions already named on Spain's page) offers a fixed per-person price that removes the
+  negotiation — they all price per villa or per room, exactly like the gap already closed for
+  Italy, Portugal, Greece and France. Spain's existing FAQ list has only two entries (catered
+  Mallorca confirmation, Ibiza suitability) — it's one of three country pages (with Croatia,
+  Austria/Germany) still lacking this FAQ.
+- Suggested page type: new FAQ entry on the existing Spain page (bedroom/cost-dispute angle, same
+  pattern as Italy's Tuscany/Puglia FAQs and France's FAQ)
+- Status: **published** — checker-approved 2026-11-30, see
+  `drafts/pages/spain-bedroom-cost-dispute-faq.md` and the `[PUBLISHED TO PRODUCTION]` commit
+  on `main` from today.
+
+## Croatia: No One Chases Anyone for the Villa Money
+
+**Added (2026-11-30) by the keyword-researcher fallback pass**, same reason as the entry above.
+
+- Target audience: B2C
+- Why this topic: WebSearch on Croatia-specific villa group cost-splitting found no Croatia
+  villa operator (rentluxuryvillascroatia.com, Marriott Homes & Villas, Novasol) addressing
+  bedroom-cost disputes at all — they price per villa by guest count only. The generic sources
+  that do cover the pain point (Next Avenue's "How to Share a Vacation Villa and Remain Friends,"
+  which advises settling the split before booking) confirm it's a recognized, recurring problem
+  for any group villa booking, not something specific to one destination — the same generalized
+  grounding already used to justify the Italy and France FAQs. Croatia's existing FAQ list has
+  only two entries (general suitability, boat-day add-on) and is one of the three remaining
+  country pages without this FAQ after Spain (above).
+- Suggested page type: new FAQ entry on the existing Croatia page (bedroom/cost-dispute angle,
+  same pattern as Italy, Portugal, Greece, France and Spain above)
+- Status: not started
+
+## Austria: One All-Inclusive Price, Whether It's a Lakeside Chalet or a Ski Week
+
+**Added (2026-11-30) by the keyword-researcher fallback pass**, same reason as the two entries
+above.
+
+- Target audience: B2C
+- Why this topic: The same organizer pain point again, this time with a ski-specific angle: a
+  Mumsnet ski-chalet cost-sharing thread shows the dispute extends beyond summer villas into
+  catered ski chalets — who pays for child-specific extras, whether a less-skiable room justifies
+  a lower share — confirming the pain point applies to Austria's own dual summer/winter chalet
+  model, not just a Mediterranean villa. No Austria chalet operator found addresses this with a
+  fixed per-person price; they price per chalet or per bed. Austria's existing FAQ list has only
+  two entries (catered chalet confirmation, Salzkammergut summer description) and, after Spain
+  and Croatia above, is the last remaining country page (together with Germany) without this
+  FAQ — Austria is picked ahead of Germany because its FAQ list is thinner (two entries vs.
+  Germany's two, but Austria's chalet/ski framing gives a distinct angle from the five already
+  shipped, rather than a sixth near-identical restatement).
+- Suggested page type: new FAQ entry on the existing Austria page (bedroom/cost-dispute angle,
+  same pattern as Italy, Portugal, Greece, France, Spain and Croatia above)
+- Status: not started
