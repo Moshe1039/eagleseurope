@@ -78,6 +78,7 @@ COUNTRIES = [
         "faq": [
             ("Do you offer catered exclusive private resorts in Mallorca?", "Yes. Our Mallorca exclusive private resorts include a private chef, daily housekeeping, private transfers and a host on call."),
             ("Is Ibiza suitable for a relaxed group holiday?", "Very much so. The north of the island is quiet, green and full of beautiful exclusive private resorts far from the club scene."),
+            ("How do we organise a multi-couple trip to Spain without one couple overpaying for the better bedroom?", "Simply: every Eagle's exclusive private resort in Spain is one all-inclusive price per person, not a price list per room, so no couple pays more just because their bedroom has the better view or the bigger bed. Each couple pays its own share directly, a deposit to confirm and the balance before arrival, so there's no room-by-room negotiation to have in the first place."),
         ],
     },
     {
