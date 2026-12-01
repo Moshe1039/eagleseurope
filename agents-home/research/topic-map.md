@@ -256,7 +256,12 @@ draft text, and today's report for the open question this still leaves for the h
   the open question (see rejection note above)
 - Status: **not started** — human input needed on whether to use a different country's page, or
   mark this entry superseded by the existing Switzerland FAQ. Not re-attempted until that's
-  answered. **Still unresolved as of 2026-10-29 (third day running) — see today's report.**
+  answered. **Still unresolved as of 2026-12-01 (35th day running) — see today's report.** Today
+  there were other unblocked `not started` entries available (Croatia, Austria, both added
+  2026-11-30), so this pass acted on Croatia instead of running the keyword-researcher fallback —
+  but this entry itself is still untouched and still needs the human call above.
+
+  **Still unresolved as of 2026-10-29 (third day running) — see today's report.**
   Because this is the only `not started` entry and it's explicitly blocked pending a human call,
   today's pass treated the topic map as having no safe actionable entry and ran the
   keyword-researcher fallback (per the routine's step 2) to add fresh entries below rather than
@@ -1062,7 +1067,9 @@ already shipped for Italy, Portugal, Greece and France.
   country pages without this FAQ after Spain (above).
 - Suggested page type: new FAQ entry on the existing Croatia page (bedroom/cost-dispute angle,
   same pattern as Italy, Portugal, Greece, France and Spain above)
-- Status: not started
+- Status: **published** — checker-approved 2026-12-01, see
+  `drafts/pages/croatia-bedroom-cost-dispute-faq.md` and the `[PUBLISHED TO PRODUCTION]` commit
+  on `main` (`1fe9161`) from today.
 
 ## Austria: One All-Inclusive Price, Whether It's a Lakeside Chalet or a Ski Week
 
