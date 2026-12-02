@@ -1090,4 +1090,6 @@ above.
   shipped, rather than a sixth near-identical restatement).
 - Suggested page type: new FAQ entry on the existing Austria page (bedroom/cost-dispute angle,
   same pattern as Italy, Portugal, Greece, France, Spain and Croatia above)
-- Status: not started
+- Status: **published** — ski-week/room-proximity angle, checker-approved 2026-12-02, see
+  `drafts/pages/austria-ski-chalet-cost-dispute-faq.md` and the `[PUBLISHED TO PRODUCTION]`
+  commit on `main` (`9ff1d6f`) from today.
