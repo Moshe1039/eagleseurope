@@ -201,6 +201,7 @@ COUNTRIES = [
         "faq": [
             ("Can we book a catered chalet in Austria?", "Yes. Our chalets in Tyrol include a private chef, daily housekeeping, transfers and a host."),
             ("What is the Salzkammergut like in summer?", "Warm days, swimmable lakes and mountain walks, with Salzburg nearby."),
+            ("How do we organise a multi-couple ski week in Austria without one couple paying more for the better room?", "Easily: every Eagle's catered chalet in Austria is one all-inclusive price per person, whether it's a summer week by the lake or a winter ski week in Tyrol — not a price list per room or per bed, so no couple pays extra because their room is closer to the lift or has the better view. Each couple pays its own share directly, a deposit to confirm and the balance before arrival, so there's no negotiation over who covers what."),
         ],
     },
     {
