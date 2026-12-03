@@ -1098,8 +1098,9 @@ above.
 
 **Added (2026-12-03) by the keyword-researcher fallback pass** — the topic map's only
 `not started` entry (the leadership-retreat FAQ) is still blocked on a human call, now
-thirty-six days running since 2026-10-28, so this pass restocked fresh entries rather than
-re-attempting it a thirty-sixth time. This re-checked `../src/countries.py` directly against all
+thirty-seven days running since 2026-10-28 (following on from the 2026-12-02 entry's own count
+of thirty-six), so this pass restocked fresh entries rather than re-attempting it a
+thirty-seventh time. This re-checked `../src/countries.py` directly against all
 9 countries' `faq` lists: Italy, Portugal, Greece, France, Spain, Croatia and Austria all now
 carry the bedroom/cost-dispute FAQ (one all-inclusive price per person, no per-room haggling).
 Germany is the only remaining country page without it, and its `faq` list is also the shortest
