@@ -225,6 +225,7 @@ COUNTRIES = [
         "faq": [
             ("Is the Mosel Valley good for a group wine holiday?", "Yes. Exclusive private resorts in the valley come with private tastings at family wineries and river days between villages."),
             ("Do you have chalets in the Bavarian Alps?", "Yes, for summer walking holidays and winter stays, with a private chef included."),
+            ("How do we organise a multi-couple trip to Germany without one couple paying more for the better room?", "Easily: every Eagle's exclusive private resort or chalet in Germany is one all-inclusive price per person, whether it's a Mosel wine week or a Bavarian Alps chalet stay, not a price list per room or per night, so no couple pays extra for the better room or the better view. Each couple pays its own share directly, a deposit to confirm and the balance before arrival, so there's no negotiation over who covers what."),
         ],
     },
 ]
