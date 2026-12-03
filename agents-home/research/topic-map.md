@@ -1093,3 +1093,52 @@ above.
 - Status: **published** — ski-week/room-proximity angle, checker-approved 2026-12-02, see
   `drafts/pages/austria-ski-chalet-cost-dispute-faq.md` and the `[PUBLISHED TO PRODUCTION]`
   commit on `main` (`9ff1d6f`) from today.
+
+## Germany: One All-Inclusive Price, Whether It's a Mosel Wine Week or a Bavarian Alps Chalet
+
+**Added (2026-12-03) by the keyword-researcher fallback pass** — the topic map's only
+`not started` entry (the leadership-retreat FAQ) is still blocked on a human call, now
+thirty-six days running since 2026-10-28, so this pass restocked fresh entries rather than
+re-attempting it a thirty-sixth time. This re-checked `../src/countries.py` directly against all
+9 countries' `faq` lists: Italy, Portugal, Greece, France, Spain, Croatia and Austria all now
+carry the bedroom/cost-dispute FAQ (one all-inclusive price per person, no per-room haggling).
+Germany is the only remaining country page without it, and its `faq` list is also the shortest
+on the site at only two entries.
+
+- Target audience: B2C
+- Why this topic: WebSearch on Bavarian Alps and Mosel Valley group villa/chalet rentals found no
+  operator (Airbnb, Vrbo, Expedia, Casapilot and Houfy listings for Trarbach, Graach an der Mosel
+  and the Garmisch/Grainau area) pricing a stay any way other than per night or per bedroom —
+  several listings explicitly itemize a per-night rental fee plus a separate one-time cleaning/
+  linen charge. Generic cost-splitting guidance (Houfy's "How to Split the Cost of a Group
+  Vacation Rental Fairly") confirms groups are left to work out per-bedroom or per-head splits
+  themselves, with no fixed per-person price removing the negotiation — the same generalized
+  grounding already used to justify the France and Croatia FAQs, since no Germany-specific
+  dispute story was found, same as those two cases.
+- Suggested page type: new FAQ entry on the existing Germany page (bedroom/cost-dispute angle,
+  same pattern as Italy, Portugal, Greece, France, Spain, Croatia and Austria above)
+- Status: **published** — checker-approved 2026-12-03, see
+  `drafts/pages/germany-bedroom-cost-dispute-faq.md` and the `[PUBLISHED TO PRODUCTION]` commit
+  on `main` from today.
+
+## Portugal: Picking Your Two Experiences Without the Group Vote Dragging On
+
+**Added (2026-12-03) by the keyword-researcher fallback pass**, same reason as the Germany entry
+above.
+
+- Target audience: B2C
+- Why this topic: WebSearch on group-vacation decision fatigue (Much Better Adventures' piece on
+  decision fatigue in travel planning, Nomadic Matt's "paradox of choice" article, a TU Delft
+  thesis finding couples get overwhelmed comparing too many options, and Avantstay's own advice
+  to give the trip leader veto power over a few key items while putting everything else to a
+  group vote) confirms choice overload is a real, recurring friction point in group trip
+  planning — but none of this is destination- or operator-specific; it is generic travel-planning
+  advice, the same kind of generalized grounding already used for the France/Croatia/Germany
+  cost-dispute FAQs above, applied here to a different pain point (which experiences to pick, not
+  how to split the cost). This product's own "choose 2 of 6 attractions" structure is a direct,
+  built-in answer to that exact friction, and no country page currently has an FAQ explaining how
+  the group actually makes that choice. Portugal is picked because its FAQ list (3 entries) has
+  room and none of its existing FAQs touch decision-making, only logistics and timing.
+- Suggested page type: new FAQ entry on the existing Portugal page (decision-fatigue angle,
+  distinct from every bedroom/cost-dispute FAQ above)
+- Status: not started
