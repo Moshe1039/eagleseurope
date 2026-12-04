@@ -104,6 +104,7 @@ COUNTRIES = [
             ("Can we stay in a quinta in the Douro Valley?", "Yes. We arrange wine estates and exclusive private resorts in the Douro with a private chef and private tastings."),
             ("Is the Algarve good outside summer?", "Yes. Spring and autumn are warm and calm, with far fewer visitors."),
             ("Is there an all-inclusive option in the Algarve that isn't a resort hotel?", "Yes. Every Eagle's exclusive private resort in the Algarve comes with a private chef, housekeeping, private transfers and a host built into one all-inclusive price per person — so your group gets full privacy with nothing left to arrange yourselves, unlike a shared resort hotel or a self-catering rental where a chef or transfers are extras booked separately."),
+            ("With so many ways to spend a day between the Algarve, Comporta, the Douro and Sintra, how do we agree on an itinerary without weeks of group chat?", "There's no group vote to run. Each booking comes with a choice of two experiences from a set list — a quinta crossing in the Douro, a Sintra palace day, time on the water from the Algarve or Comporta — picked once by whoever is organizing, and we build the rest of the trip around that choice. The group spends a few minutes deciding, not weeks weighing every option before anyone can book."),
         ],
     },
     {

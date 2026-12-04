@@ -1142,4 +1142,5 @@ above.
   room and none of its existing FAQs touch decision-making, only logistics and timing.
 - Suggested page type: new FAQ entry on the existing Portugal page (decision-fatigue angle,
   distinct from every bedroom/cost-dispute FAQ above)
-- Status: not started
+- Status: **drafted** — pending checker review, see
+  `drafts/pages/portugal-two-experiences-no-vote-faq.md`
