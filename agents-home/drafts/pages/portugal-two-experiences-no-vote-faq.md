@@ -3,7 +3,7 @@ topic_map_entry: Portugal: Picking Your Two Experiences Without the Group Vote D
 target_audience: B2C
 edit_type: faq_entry
 file_edited: ../src/countries.py
-status: pending_checker_review
+status: published
 ---
 
 # Portugal FAQ: deciding what to do without a long group vote
