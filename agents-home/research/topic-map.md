@@ -1145,3 +1145,71 @@ above.
 - Status: **published** — checker-approved 2026-12-04, see
   `drafts/pages/portugal-two-experiences-no-vote-faq.md` and the `[PUBLISHED TO PRODUCTION]`
   commit on `main` (`93bc9d0`) from today.
+
+## Croatia: Does the Private Chef Handle Dietary Restrictions and Allergies?
+
+**Added (2026-12-05) by the keyword-researcher fallback pass** — the topic map's only
+`not started` entry (the leadership-retreat FAQ) is still blocked on a human call, now 39 days
+running since 2026-10-28, so this pass restocked fresh entries rather than re-attempting it a
+thirty-ninth time. This re-checked `../src/countries.py` directly against all 9 countries' `faq`
+lists: every other country's FAQ list mentions the private chef explicitly somewhere (a
+confirmation question, or a chef reference inside another answer) — Croatia is the only one of
+the nine whose three FAQs (general suitability, boat-day add-on, villa-money bedroom dispute)
+never mention the chef at all, despite the private chef being named as a core feature in
+Croatia's own `intro` copy.
+
+- Target audience: B2C
+- Why this topic: WebSearch on catered villas and private chefs (Inspirato, Fantasia Villas,
+  Tripwix, Haute Retreats, Take a Chef, Villanovo, Elite Havens) shows every competitor in this
+  exact market treats "the chef handles dietary restrictions and allergies, gathered in a
+  pre-arrival form" as a standard, explicitly marketed capability — several name it outright as a
+  selling point (Elite Havens: the chef "will customize any dish for allergies or picky eaters").
+  Eagle's Europe already does this structurally (one chef, one group, no shared hotel kitchen to
+  navigate), but no country page states it anywhere, and Croatia's page does not even confirm the
+  chef exists in its FAQ list, let alone that dietary needs are handled — a direct, verifiable gap
+  against what every competitor already promises in writing.
+- Suggested page type: new FAQ entry on the existing Croatia page (chef/dietary-accommodation
+  angle, distinct from Croatia's existing suitability, boat-day and bedroom-dispute FAQs)
+- Status: **published** — checker-approved 2026-12-05, see
+  `drafts/pages/croatia-chef-dietary-faq.md` and the `[PUBLISHED TO PRODUCTION]` commit on `main`
+  from today.
+
+## France: Picking Two of Four Regions Without a Long Group Vote
+
+**Added (2026-12-05) by the keyword-researcher fallback pass**, same reason as the entry above.
+Applies the same decision-fatigue pattern shipped for Portugal on 2026-12-04 to a second country.
+
+- Target audience: B2C
+- Why this topic: Further WebSearch on group-trip decision fatigue (Avantstay's "how to plan a
+  group vacation without falling apart" and "first-time group trip planner's guide," Simpson
+  Travel's note that being the organizer "can suck up hours in research") confirms the same
+  friction already used to justify Portugal's FAQ: large groups stall when faced with too many
+  open-ended choices, and the practical fixes these sources suggest (limit the shortlist, assign
+  a deadline, let one person decide) all describe working around a problem this product's "pick 2
+  of 6" structure avoids by design. France's four regions (Provence, Côte d'Azur, Dordogne,
+  Bordeaux) each now carry a named, distinct day (market-and-ochre-village, hill-village-and-
+  coastal-path, canoe-and-market, château tasting) — a natural "choose two" set, and none of
+  France's existing three FAQs (chef confirmation, lavender timing, bedroom dispute) touch
+  decision-making at all.
+- Suggested page type: new FAQ entry on the existing France page (decision-fatigue angle, same
+  pattern as Portugal's FAQ above)
+- Status: **not started**
+
+## Italy: How Far Ahead Should We Book, Especially for Tuscany, Amalfi or Lake Como?
+
+**Added (2026-12-05) by the keyword-researcher fallback pass**, same reason as the two entries
+above.
+
+- Target audience: B2C
+- Why this topic: WebSearch on luxury villa booking lead times finds specific, named guidance for
+  exactly Italy's most in-demand regions — one Italy-focused guide recommends booking Tuscany and
+  the Amalfi Coast 9-12 months ahead given how fast high-demand areas fill, and a Lake Como
+  specialist advises booking "as far as a year in advance." Generic sources (Simpson Travel,
+  villapads.com, Tripwix) corroborate that larger group properties in peak season are among the
+  first availability to tighten, and that add-ons (chef, transfers) should be booked early too.
+  No current FAQ on any country page addresses booking lead time at all, and Italy is the
+  strongest fit since the named guidance is specific to its own regions (Tuscany, Amalfi, Como),
+  not generic.
+- Suggested page type: new FAQ entry on the existing Italy page (booking-timing angle, distinct
+  from Italy's existing chef, best-region, Puglia-cost and Tuscany-bedroom FAQs)
+- Status: **not started**
