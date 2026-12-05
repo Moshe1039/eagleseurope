@@ -155,6 +155,7 @@ COUNTRIES = [
             ("Is Croatia good for an exclusive private resort holiday with friends?", "Yes. Large stone exclusive private resorts with pools, island boat days and relaxed evenings make it ideal for groups."),
             ("Do your exclusive private resorts in Croatia include a boat day?", "We can add a private boat day to the islands as one of your experiences."),
             ("How do we organise a multi-couple trip to Croatia without one couple chasing everyone else for the villa money?", "Easily: every Eagle's exclusive private resort in Croatia is one all-inclusive price per person, not a lump sum the organising couple has to collect and split. Each couple pays its own share directly, a deposit to confirm and the balance before arrival, so whoever books the Dalmatian Coast, Hvar or Istria stay never has to follow up on anyone else's half."),
+            ("Can your private chef in Croatia handle allergies or dietary restrictions across the group?", "Yes. Before you arrive, we gather everyone's dietary needs and allergies, and the chef builds every breakfast and dinner around them, so no one is eating a separate meal or working around a menu that doesn't fit."),
         ],
     },
     {
