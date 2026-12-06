@@ -1193,7 +1193,9 @@ Applies the same decision-fatigue pattern shipped for Portugal on 2026-12-04 to 
   decision-making at all.
 - Suggested page type: new FAQ entry on the existing France page (decision-fatigue angle, same
   pattern as Portugal's FAQ above)
-- Status: **not started**
+- Status: **published** — checker-approved 2026-12-06, see
+  `drafts/pages/france-two-regions-no-vote-faq.md` and the `[PUBLISHED TO PRODUCTION]` commit
+  on `main` from today.
 
 ## Italy: How Far Ahead Should We Book, Especially for Tuscany, Amalfi or Lake Como?
 
