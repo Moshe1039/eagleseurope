@@ -1214,4 +1214,6 @@ above.
   not generic.
 - Suggested page type: new FAQ entry on the existing Italy page (booking-timing angle, distinct
   from Italy's existing chef, best-region, Puglia-cost and Tuscany-bedroom FAQs)
-- Status: **not started**
+- Status: **published** — checker-approved 2026-12-07, see
+  `drafts/pages/italy-booking-lead-time-faq.md` and the `[PUBLISHED TO PRODUCTION]` commit on
+  `main` from today.
