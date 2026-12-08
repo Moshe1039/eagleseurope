@@ -1217,3 +1217,71 @@ above.
 - Status: **published** — checker-approved 2026-12-07, see
   `drafts/pages/italy-booking-lead-time-faq.md` and the `[PUBLISHED TO PRODUCTION]` commit on
   `main` from today.
+
+## Spain: Choosing Two of Four Regions Without a Long Group Vote
+
+**Added (2026-12-08) by the keyword-researcher fallback pass** — the topic map's only
+`not started` entry (the leadership-retreat FAQ) is still blocked on a human call, now 42 days
+running since 2026-10-28, so this pass restocked fresh entries rather than re-attempting it a
+forty-second time. This continues the decision-fatigue FAQ pattern already shipped for Portugal
+(2026-12-04) and France (2026-12-06), applied here to a third country.
+
+- Target audience: B2C
+- Why this topic: Further WebSearch on group villa planning (groupaccommodation.com's "Villa
+  Holidays: Why Families Love Them," which advises appointing a decision-maker/trip-planner and
+  agreeing the destination first precisely because groups otherwise stall; a "Two Weeks in
+  August" villa-holiday survival guide describing shared decisions as a recurring source of
+  friction once a group settles in) confirms the same generic choice-overload pain point already
+  used to justify the Portugal and France FAQs — no Spain-specific source was found, same as
+  those two cases. Spain's page names four regions (Mallorca, Ibiza, Andalusia, Costa Brava),
+  each already carrying its own named day (Tramuntana hike-and-tasting, Moscarter lighthouse
+  loop, Ronda-and-white-villages, Camí de Ronda-and-medieval-villages) — a natural "choose two"
+  set, and none of Spain's existing three FAQs (Mallorca catered confirmation, Ibiza suitability,
+  bedroom dispute) touch decision-making at all.
+- Suggested page type: new FAQ entry on the existing Spain page (decision-fatigue angle, same
+  pattern as the Portugal and France FAQs above)
+- Status: **published** — checker-approved 2026-12-08, see
+  `drafts/pages/spain-two-regions-no-vote-faq.md` and the `[PUBLISHED TO PRODUCTION]` commit on
+  `main` from today.
+
+## Switzerland: Choosing Two of Three Regions Without a Long Group Vote
+
+**Added (2026-12-08) by the keyword-researcher fallback pass**, same reason as the Spain entry
+above.
+
+- Target audience: B2C
+- Why this topic: Same generalized decision-fatigue grounding as the Spain entry above — no
+  Switzerland-specific source addresses choosing between regions for a group stay, so this relies
+  on the same generic group-planning advice (appoint a decision-maker, agree the base first)
+  already used for Portugal, France and Spain. Switzerland's page names three regions (Engadin &
+  St. Moritz, Zermatt, Lavaux & Lake Geneva), each already carrying its own named day (a lake
+  walk to Lej da Staz or Heidi's Flower Trail, the Gornergrat railway and Five Lakes Trail, the
+  St-Saphorin–Chexbres or Épesses–Lutry terrace walks) — a natural "choose two" set. None of
+  Switzerland's existing three FAQs (catered chalets, summer suitability, corporate offsite) touch
+  decision-making, and Switzerland's FAQ list is one of the shortest on the site alongside Austria
+  and Germany, all still missing this angle.
+- Suggested page type: new FAQ entry on the existing Switzerland page (decision-fatigue angle,
+  same pattern as Portugal, France and Spain above)
+- Status: not started
+
+## Austria: Choosing Two of Three Regions Without a Long Group Vote
+
+**Added (2026-12-08) by the keyword-researcher fallback pass**, same reason as the two entries
+above.
+
+- Target audience: B2C
+- Why this topic: Same generalized decision-fatigue grounding again — WebSearch on group ski-trip
+  organizing (Sno's advice to nominate a group leader early and agree the board basis before
+  searching; Snowmagazine's advice to clarify upfront what a package budget covers) confirms the
+  same choice-overload pattern extends into Austria's dual summer/ski model, with no
+  Austria-specific source addressing a choice between regions. Austria's page names three regions
+  (Tyrol, Salzkammergut, Wachau Valley), each already carrying its own named day (Seefeld's
+  circular walks to Triendlsäge, the Fuschlsee-to-Hallstatt day, the Dürnstein-to-Melk Abbey
+  river crossing) — a natural "choose two" set. None of Austria's existing three FAQs (catered
+  chalet, Salzkammergut summer, ski-week bedroom dispute) touch decision-making. Austria is picked
+  ahead of Germany (the other remaining country without this FAQ) only because it was the last of
+  the three thin-FAQ countries left untouched after today's Spain and Switzerland entries;
+  Germany remains available for a future pass.
+- Suggested page type: new FAQ entry on the existing Austria page (decision-fatigue angle, same
+  pattern as Portugal, France, Spain and Switzerland above)
+- Status: not started
