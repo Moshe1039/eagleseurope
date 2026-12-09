@@ -1262,7 +1262,9 @@ above.
   and Germany, all still missing this angle.
 - Suggested page type: new FAQ entry on the existing Switzerland page (decision-fatigue angle,
   same pattern as Portugal, France and Spain above)
-- Status: not started
+- Status: **published** — checker-approved 2026-12-09, see
+  `drafts/pages/switzerland-two-regions-no-vote-faq.md` and the `[PUBLISHED TO PRODUCTION]`
+  commit on `main` from today.
 
 ## Austria: Choosing Two of Three Regions Without a Long Group Vote
 
