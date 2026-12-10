@@ -1286,4 +1286,6 @@ above.
   Germany remains available for a future pass.
 - Suggested page type: new FAQ entry on the existing Austria page (decision-fatigue angle, same
   pattern as Portugal, France, Spain and Switzerland above)
-- Status: not started
+- Status: **published** — checker-approved 2026-12-10, see
+  `drafts/pages/austria-two-regions-no-vote-faq.md` and the `[PUBLISHED TO PRODUCTION]` commit
+  (`0c934d8`) on `main` from today.
