@@ -1289,3 +1289,69 @@ above.
 - Status: **published** — checker-approved 2026-12-10, see
   `drafts/pages/austria-two-regions-no-vote-faq.md` and the `[PUBLISHED TO PRODUCTION]` commit
   (`0c934d8`) on `main` from today.
+
+## Germany: Choosing Two of Three Regions Without a Long Group Vote
+
+**Added (2026-12-11) by the keyword-researcher fallback pass** — the topic map's only
+`not started` entry (the leadership-retreat FAQ) is still blocked on a human call, now 45 days
+running since 2026-10-28, so this pass restocked fresh entries rather than re-attempting it a
+forty-fifth time. This pass re-checked `../src/countries.py` directly against all 9 countries'
+`faq` lists for the decision-fatigue "choose two regions" pattern already shipped for Portugal
+(as "two experiences"), France, Spain, Switzerland and Austria: **four countries still lack it —
+Italy, Greece, Croatia and Germany** (the topic map's own prior notes undercounted this, having
+said Germany was the only one left after the 2026-12-08 Austria entry; a fresh read of the file
+shows otherwise). Of the four, Germany's FAQ list is the shortest on the entire site at three
+entries, so it's picked first; Greece and Croatia follow as the next two entries below, and Italy
+is left out of this pass — its page has six regions, not three or four, so "choose two" maps
+less cleanly onto a simple either/or choice and deserves its own framing rather than a mechanical
+copy of this pattern.
+
+- Target audience: B2C
+- Why this topic: WebSearch on group-trip decision fatigue (Much Better Adventures on decision
+  fatigue in travel planning, Nomadic Matt's "paradox of choice" piece, Avantstay's own advice on
+  picking a destination when a group can't agree) confirms the same generic choice-overload
+  pattern already used to justify the Portugal, France, Spain, Switzerland and Austria entries —
+  no Germany-specific source was found, same as those cases. Germany's page names three regions
+  (Bavarian Alps, Mosel Valley, Lake Constance), each already carrying its own named day
+  (Neuschwanstein-and-Eibsee, a family winery tasting between Traben-Trarbach and Zell, Mainau
+  Island and Meersburg Castle) — a natural "choose two" set, and none of Germany's three existing
+  FAQs (Mosel suitability, Bavarian chalets, bedroom dispute) touch decision-making at all.
+- Suggested page type: new FAQ entry on the existing Germany page (decision-fatigue angle, same
+  pattern as Portugal, France, Spain, Switzerland and Austria above)
+- Status: **published** — checker-approved 2026-12-11, see
+  `drafts/pages/germany-two-regions-no-vote-faq.md` and the `[PUBLISHED TO PRODUCTION]` commit
+  on `main` from today.
+
+## Greece: Choosing Two of Four Regions Without a Long Group Vote
+
+**Added (2026-12-11) by the keyword-researcher fallback pass**, same reason as the Germany entry
+above.
+
+- Target audience: B2C
+- Why this topic: Same generalized decision-fatigue grounding as the Germany entry above — no
+  Greece-specific source addresses choosing between regions for a group villa stay. Greece's page
+  names four regions (Crete, the Cyclades, the Peloponnese, Corfu), each already carrying its own
+  named day (Knossos/Elafonissi/Archanes wine villages, a Delos-and-Antiparos-cave day, Mystras
+  and the Mani's tower villages, Paleokastritsa's coves and an Old Town evening) — a natural
+  "choose two" set. None of Greece's existing four FAQs (Crete chef, best island, Crete for two
+  couples, Cyclades ferry logistics) touch decision-making between regions.
+- Suggested page type: new FAQ entry on the existing Greece page (decision-fatigue angle, same
+  pattern as Germany above and Portugal/France/Spain/Switzerland/Austria before it)
+- Status: not started
+
+## Croatia: Choosing Two of Three Regions Without a Long Group Vote
+
+**Added (2026-12-11) by the keyword-researcher fallback pass**, same reason as the two entries
+above.
+
+- Target audience: B2C
+- Why this topic: Same generalized decision-fatigue grounding again — no Croatia-specific source
+  addresses choosing between regions for a group stay. Croatia's page names three regions
+  (Dalmatian Coast, Hvar, Istria), each already carrying its own named day (a Blue Cave speedboat
+  day via Hvar and the Pakleni Islands, lavender rows at Velo Grablje or a Pakleni sailing day,
+  a Motovun truffle hunt or Grožnjan and a Malvazija tasting) — a natural "choose two" set. None
+  of Croatia's existing four FAQs (general suitability, boat-day add-on, bedroom-money dispute,
+  chef dietary handling) touch decision-making between regions.
+- Suggested page type: new FAQ entry on the existing Croatia page (decision-fatigue angle, same
+  pattern as Germany and Greece above)
+- Status: not started
