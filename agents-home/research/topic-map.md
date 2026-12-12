@@ -1337,7 +1337,8 @@ above.
   couples, Cyclades ferry logistics) touch decision-making between regions.
 - Suggested page type: new FAQ entry on the existing Greece page (decision-fatigue angle, same
   pattern as Germany above and Portugal/France/Spain/Switzerland/Austria before it)
-- Status: not started
+- Status: **drafted** — pending checker review, see
+  `drafts/pages/greece-two-regions-no-vote-faq.md`
 
 ## Croatia: Choosing Two of Three Regions Without a Long Group Vote
 
