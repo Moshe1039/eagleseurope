@@ -1337,8 +1337,13 @@ above.
   couples, Cyclades ferry logistics) touch decision-making between regions.
 - Suggested page type: new FAQ entry on the existing Greece page (decision-fatigue angle, same
   pattern as Germany above and Portugal/France/Spain/Switzerland/Austria before it)
-- Status: **drafted** — pending checker review, see
-  `drafts/pages/greece-two-regions-no-vote-faq.md`
+- Status: **published** — checker-approved 2026-12-12, see
+  `drafts/pages/greece-two-regions-no-vote-faq.md` and the `[PUBLISHED TO PRODUCTION]` commit
+  (`364eefa`) on `main` from that day. **Bookkeeping correction (2026-12-13):** this entry was
+  left at `drafted — pending checker review` after it actually published on 2026-12-12 — the
+  commit and that day's report both confirm it went live same-day. Fixed here so the next pass
+  doesn't mistake this for still-pending (same recurring bookkeeping slip as Algarve, Crete, Lake
+  Como and Dalmatian Coast earlier).
 
 ## Croatia: Choosing Two of Three Regions Without a Long Group Vote
 
@@ -1355,4 +1360,6 @@ above.
   chef dietary handling) touch decision-making between regions.
 - Suggested page type: new FAQ entry on the existing Croatia page (decision-fatigue angle, same
   pattern as Germany and Greece above)
-- Status: not started
+- Status: **published** — checker-approved 2026-12-13, see
+  `drafts/pages/croatia-two-regions-no-vote-faq.md` and the `[PUBLISHED TO PRODUCTION]` commit
+  on `main` from today.
