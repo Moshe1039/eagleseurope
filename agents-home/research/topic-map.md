@@ -1363,3 +1363,62 @@ above.
 - Status: **published** — checker-approved 2026-12-13, see
   `drafts/pages/croatia-two-regions-no-vote-faq.md` and the `[PUBLISHED TO PRODUCTION]` commit
   on `main` from today.
+
+## Switzerland: Does the Private Chef Handle Dietary Restrictions and Allergies?
+
+**Added (2026-12-14) by the keyword-researcher fallback pass** — the topic map's only
+`not started` entry (the leadership-retreat FAQ) is still blocked on a human decision, now 47
+days running since 2026-10-28, so this pass restocked fresh entries rather than re-attempting it
+a forty-seventh time. This re-checked `../src/countries.py` directly against all 9 countries'
+`faq` lists: Croatia is the only one that explicitly confirms the chef handles dietary
+restrictions/allergies (added 2026-12-05) — every other country, including Switzerland, mentions
+the chef only as a general amenity, never dietary handling specifically.
+
+- Target audience: B2C
+- Why this topic: WebSearch on private villa/chalet chefs and dietary accommodation finds this is
+  an industry-wide norm, not specific to any one destination — Emma Villas (an Italy-focused
+  operator) requires allergies in writing at menu-confirmation time; GroupAccommodation.com's
+  guide to hiring a private chef for a group stay advises putting dietary restrictions and the
+  final guest count in writing before the chef arrives, specifically for group bookings; Isleblue
+  and Take a Chef both list a dietary/allergy/cuisine-preference intake as a standard pre-arrival
+  step for villa chef bookings. None of these are Switzerland-specific, but neither was the
+  research used to justify Croatia's version of this FAQ (Inspirato, Fantasia Villas, Tripwix,
+  Elite Havens, etc.) — the pattern generalizes across the whole catered-chef market, which is
+  exactly the grounding Croatia's entry used. Switzerland is picked next because its chalet model
+  leans on rich, fixed-format meals (fondue, raclette) named in its own `table` copy, where a
+  dietary question is a natural, concrete thing an organizer would actually ask before booking,
+  and because it already serves a second audience (the corporate-offsite FAQ) that broadens who
+  might ask it.
+- Suggested page type: new FAQ entry on the existing Switzerland page (chef/dietary-accommodation
+  angle, same pattern as Croatia's chef-dietary FAQ above)
+- Status: **published** — checker-approved 2026-12-14, see
+  `drafts/pages/switzerland-chef-dietary-faq.md` and the `[PUBLISHED TO PRODUCTION]` commit on
+  `main` from today.
+
+## Italy: Narrowing Six Regions Down Before Anyone Has to Vote
+
+**Added (2026-12-14) by the keyword-researcher fallback pass**, same reason as the entry above.
+Every other country's page now has a "choose two regions without a long group vote" FAQ (Portugal,
+France, Spain, Switzerland, Austria, Germany, Greece, Croatia), but Italy was deliberately left out
+of that mechanical rollout on 2026-12-11's pass: its page has six regions (Tuscany, Amalfi Coast,
+Puglia, Sicily, Lake Como, Sardinia), not three or four, so a straight "choose between these two"
+framing doesn't fit the same way — it needs its own angle.
+
+- Target audience: B2C
+- Why this topic: WebSearch on choice overload with a large option set (rather than a simple
+  either/or) confirms the relevant fix is different in kind, not just degree — Nomadic Matt's
+  "Too Many Places: Overcoming the Paradox of Choice" explicitly recommends starting from a long
+  list and refining it against a few criteria until it narrows down, rather than deciding among
+  everything at once; a 2017 Emerald Publishing chapter on tourist choice-overload research names
+  "reducing choice-set complexity" — shrinking the set before deciding — as a distinct remedy from
+  simply picking between two known options; Atlassian's own decision-fatigue guidance recommends
+  prioritizing and sequencing choices because fatigue compounds with each additional option
+  compared. No source addresses a six-region group vote specifically, so this should be framed
+  around the general "shrink the list first, then pick" pattern rather than a group-travel-specific
+  statistic. Italy's existing FAQ list (chef confirmation, best-region recommendation, Puglia
+  cost-dispute, Tuscany bedroom-dispute, booking lead time) already has a "which region is best"
+  entry that gestures at this but doesn't address the mechanics of narrowing six down with a group.
+- Suggested page type: new FAQ entry on the existing Italy page (six-region narrowing angle,
+  distinct from the mechanical "choose two of three/four" FAQs shipped elsewhere — frame it as
+  narrowing to a shortlist first, not a straight either/or)
+- Status: not started
