@@ -1421,4 +1421,5 @@ framing doesn't fit the same way — it needs its own angle.
 - Suggested page type: new FAQ entry on the existing Italy page (six-region narrowing angle,
   distinct from the mechanical "choose two of three/four" FAQs shipped elsewhere — frame it as
   narrowing to a shortlist first, not a straight either/or)
-- Status: not started
+- Status: **drafted** — see `drafts/pages/italy-six-regions-narrowing-faq.md`, pending checker
+  review (2026-12-15).
