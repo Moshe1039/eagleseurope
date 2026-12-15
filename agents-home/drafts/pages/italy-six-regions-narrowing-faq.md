@@ -3,7 +3,7 @@ topic_map_entry: Italy: Narrowing Six Regions Down Before Anyone Has to Vote
 target_audience: B2C
 edit_type: faq_entry
 file_edited: ../src/countries.py
-status: pending_checker_review
+status: published
 ---
 
 # Italy: narrowing six regions down before anyone has to vote
