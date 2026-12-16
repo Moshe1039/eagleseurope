@@ -1424,3 +1424,77 @@ framing doesn't fit the same way — it needs its own angle.
 - Status: **published** — checker-approved 2026-12-15, see
   `drafts/pages/italy-six-regions-narrowing-faq.md` and the `[PUBLISHED TO PRODUCTION]` commit
   (`1d33370`) on `main` from today.
+
+## Portugal: One All-Inclusive Price, Not a Price Per Room
+
+**Added (2026-12-16) by the keyword-researcher fallback pass** — the topic map's only
+`not started` entry (the leadership-retreat FAQ) is still blocked on a human decision, now 49
+days running since 2026-10-28, so this pass restocked fresh entries rather than re-attempting it
+a forty-ninth time. This pass re-checked `../src/countries.py` directly against all 9 countries'
+`faq` lists for the bedroom/cost-dispute FAQ pattern already shipped for Italy, France, Spain,
+Croatia, Austria and Germany: **three countries still lack it — Portugal, Greece and
+Switzerland.** Portugal's FAQ list is the shortest of the three (4 entries, versus 5 each for
+Greece and Switzerland), so it's picked first; Greece and Switzerland follow as the next two
+entries below.
+
+- Target audience: B2C
+- Why this topic: WebSearch on group villa cost-splitting for the Algarve/Portugal specifically
+  found no villa operator offering a fixed per-person price — one Algarve listing search
+  (sun-hat-villas.com's "Casa Rebela") prices the whole house with add-on fees (optional
+  air-conditioning, a refundable security deposit, a per-guest group deposit, plus Portugal's
+  own per-person-per-night tourist tax), leaving a group to work out the split themselves. The
+  same generalized cost-splitting guide already used to justify the France, Croatia and Germany
+  FAQs (Houfy's "How to Split the Cost of a Group Vacation Rental (Fairly)") turned up again here,
+  confirming the pain point is generic across destinations, not something any Portugal-specific
+  operator has solved — the guide itself recommends agreeing a room plan and split method in
+  writing before anyone pays, exactly the negotiation this product's fixed per-person pricing
+  removes entirely. Portugal's existing FAQ list (quinta-Douro confirmation, Algarve-outside-summer
+  timing, all-inclusive-vs-resort, itinerary-without-a-vote) has no bedroom/cost-dispute entry at
+  all, unlike Italy, France, Spain, Croatia, Austria and Germany.
+- Suggested page type: new FAQ entry on the existing Portugal page (bedroom/cost-dispute angle,
+  same pattern as Italy, France, Spain, Croatia, Austria and Germany above)
+- Status: **published** — checker-approved 2026-12-16, see
+  `drafts/pages/portugal-bedroom-cost-dispute-faq.md` and the `[PUBLISHED TO PRODUCTION]` commit
+  on `main` from today.
+
+## Greece: One All-Inclusive Price, Not a Price Per Room
+
+**Added (2026-12-16) by the keyword-researcher fallback pass**, same reason as the Portugal entry
+above.
+
+- Target audience: B2C
+- Why this topic: WebSearch on group villa cost-splitting for Greece specifically found only
+  per-villa, per-night pricing with no per-room breakdown (Villanovo's large-group Greek villas,
+  e.g. a 4-bedroom Crete villa at €600-900/night and an 8-bedroom Mykonos villa at
+  €1,000-3,700/night; Marriott Homes & Villas lists per-night rates starting at $30 across its
+  752 large-group Greek listings) — none of these address how a group actually divides that
+  nightly figure between couples with different-sized bedrooms. No Greece-specific source
+  addresses the dispute itself, the same generalized gap already closed for France, Croatia and
+  Germany using generic cost-splitting guidance rather than a destination-specific source. Greece's
+  existing FAQ list (Crete chef, best island, Crete for two couples, Cyclades ferry logistics,
+  choose-two-regions) has no bedroom/cost-dispute entry at all, unlike Italy, France, Spain,
+  Croatia, Austria and Germany.
+- Suggested page type: new FAQ entry on the existing Greece page (bedroom/cost-dispute angle, same
+  pattern as Italy, France, Spain, Croatia, Austria and Germany above)
+- Status: **not started**
+
+## Switzerland: One All-Inclusive Price, Whether It's a Summer Chalet or a Ski Week
+
+**Added (2026-12-16) by the keyword-researcher fallback pass**, same reason as the two entries
+above.
+
+- Target audience: B2C
+- Why this topic: WebSearch on group chalet cost-splitting in Switzerland found a Zermatt listing
+  (Chalet Shalimar on isleblue.co) that prices a 5-bedroom chalet at a 3-bedroom rate with two
+  rooms locked off — direct evidence that bedroom count drives the price, with no guidance on how
+  a group splits that price fairly between couples. UK ski agencies (Alpine Answers, mentioning
+  "very good group discounts") price chalets per-person but at a single blended rate regardless of
+  room, leaving the better-room-costs-more negotiation to the group itself — the same gap already
+  closed for Austria's ski-week FAQ using the same framing. Switzerland's existing FAQ list
+  (catered chalets, summer suitability, corporate offsite, choose-two-regions, chef dietary) has no
+  bedroom/cost-dispute entry at all, despite Austria and Germany (its closest dual summer/ski
+  comparables) both having one already.
+- Suggested page type: new FAQ entry on the existing Switzerland page (bedroom/cost-dispute angle,
+  summer-chalet-or-ski-week framing like Austria's version, same underlying pattern as Italy,
+  France, Spain, Croatia, Austria and Germany above)
+- Status: **not started**
