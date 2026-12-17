@@ -1476,7 +1476,9 @@ above.
   Croatia, Austria and Germany.
 - Suggested page type: new FAQ entry on the existing Greece page (bedroom/cost-dispute angle, same
   pattern as Italy, France, Spain, Croatia, Austria and Germany above)
-- Status: **not started**
+- Status: **published** — checker-approved 2026-12-17, see
+  `drafts/pages/greece-bedroom-cost-dispute-faq.md` and the `[PUBLISHED TO PRODUCTION]` commit
+  (`f472791`) on `main` from today.
 
 ## Switzerland: One All-Inclusive Price, Whether It's a Summer Chalet or a Ski Week
 
