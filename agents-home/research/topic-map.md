@@ -1499,4 +1499,6 @@ above.
 - Suggested page type: new FAQ entry on the existing Switzerland page (bedroom/cost-dispute angle,
   summer-chalet-or-ski-week framing like Austria's version, same underlying pattern as Italy,
   France, Spain, Croatia, Austria and Germany above)
-- Status: **not started**
+- Status: **published** — checker-approved 2026-12-18, see
+  `drafts/pages/switzerland-chalet-ski-cost-dispute-faq.md` and the `[PUBLISHED TO PRODUCTION]`
+  commit (`99b7718`) on `main` from today.
