@@ -1502,3 +1502,77 @@ above.
 - Status: **published** — checker-approved 2026-12-18, see
   `drafts/pages/switzerland-chalet-ski-cost-dispute-faq.md` and the `[PUBLISHED TO PRODUCTION]`
   commit (`99b7718`) on `main` from today.
+
+## Austria: Does the Private Chef Handle Dietary Restrictions and Allergies?
+
+**Added (2026-12-19) by the keyword-researcher fallback pass** — the topic map's only
+`not started` entry (the leadership-retreat FAQ) is still blocked on a human decision, now 52
+days running since 2026-10-28, so this pass restocked fresh entries rather than re-attempting it
+a fifty-second time. This re-checked `../src/countries.py` directly against all 9 countries'
+`faq` lists for the chef/dietary-accommodation FAQ pattern first shipped for Croatia (2026-12-05)
+and Switzerland (2026-12-14): **7 countries still lack it — Italy, France, Spain, Portugal,
+Greece, Austria and Germany.** Austria is picked first of the three entries added today because
+it shares Switzerland's dual summer/winter chalet model, and fresh WebSearch surfaced a sharper,
+ski-chalet-specific framing than the general one used for Croatia/Switzerland (see below) that
+fits Austria's own winter stays particularly well. Germany and France follow as the next two
+entries below; Spain, Portugal, Greece and Italy remain available for a future pass.
+
+- Target audience: B2C
+- Why this topic: WebSearch on catered villa/chalet dietary handling (igluski.com's "5 common
+  dietary requirements questions on chalet holidays," skiworld.co.uk's dedicated
+  `/dietary-requests` page, Quarterdeck's chalet-chef-hire checklist) confirms catered-chalet
+  operators treat this as routine, but with a detail not surfaced in the research used for
+  Croatia/Switzerland: several explicitly say a serious or multi-restriction allergy should be
+  raised at the enquiry stage, before the booking is confirmed, not simply gathered later —
+  because flexibility depends on the property's kitchen setup and local ingredient availability.
+  No Austria-specific villa/chalet operator (Take a Chef's own "Private Chef in Austrian Alps"
+  page included) states this plainly as a selling point. Austria's existing FAQ list (catered
+  chalet confirmation, Salzkammergut summer, ski-week bedroom dispute, choose-two-regions) has no
+  dietary-accommodation entry at all, unlike Croatia and Switzerland.
+- Suggested page type: new FAQ entry on the existing Austria page (chef/dietary-accommodation
+  angle, same underlying pattern as Croatia and Switzerland above, framed around raising needs
+  early rather than just "before arrival")
+- Status: **published** — checker-approved 2026-12-19, see
+  `drafts/pages/austria-chef-dietary-faq.md` and the `[PUBLISHED TO PRODUCTION]` commit on `main`
+  from today.
+
+## Germany: Does the Private Chef Handle Dietary Restrictions and Allergies?
+
+**Added (2026-12-19) by the keyword-researcher fallback pass**, same reason as the Austria entry
+above.
+
+- Target audience: B2C
+- Why this topic: Same research as the Austria entry above — the catered-chalet dietary-intake
+  pattern (igluski.com, skiworld.co.uk, Quarterdeck) applies equally to Germany's own Bavarian
+  Alps chalet model, and the chef-booking platform ChefMaison (Germany-based) asks for dietary
+  preferences and allergies as a standard part of its own booking form, confirming the practice is
+  already normal for German chalet/villa chefs generally — but no catered-villa or chalet listing
+  found for the Bavarian Alps, Mosel Valley or Lake Constance states it as a guarantee. Germany's
+  existing FAQ list (Mosel suitability, Bavarian chalets, bedroom-cost-dispute, choose-two-regions)
+  has no dietary-accommodation entry at all, and its FAQ list is tied for shortest on the site
+  (4 entries, same as Austria, France and Spain).
+- Suggested page type: new FAQ entry on the existing Germany page (chef/dietary-accommodation
+  angle, same pattern as Croatia, Switzerland and the Austria entry above)
+- Status: **not started**
+
+## France: Does the Private Chef Handle Dietary Restrictions and Allergies?
+
+**Added (2026-12-19) by the keyword-researcher fallback pass**, same reason as the two entries
+above.
+
+- Target audience: B2C
+- Why this topic: WebSearch on villa chef dietary handling in France and Spain found a villa-chef
+  network stating its chefs cater to vegetarian, vegan, gluten-free, kosher, halal and various
+  food allergies, gathered during a pre-arrival consultation, and a Provence villa concierge that
+  asks about group composition and dietary needs up front as standard practice — the same
+  industry-wide norm already used to justify Croatia's and Switzerland's versions of this FAQ, not
+  a France-specific finding, the same generalized grounding pattern used repeatedly elsewhere on
+  this topic map (e.g. the France/Croatia/Germany bedroom-cost-dispute FAQs). No villa operator in
+  the search results names kosher or halal handling specifically, which is a detail worth
+  surfacing given the product's B2C Israeli-leaning audience. France's existing FAQ list (chef
+  confirmation, lavender timing, bedroom-cost-dispute, choose-two-regions) has no dedicated
+  dietary-accommodation entry, despite its first FAQ already confirming a private chef generally.
+- Suggested page type: new FAQ entry on the existing France page (chef/dietary-accommodation
+  angle, same pattern as Croatia, Switzerland, Austria and Germany above — consider naming kosher
+  and halal explicitly, a detail not yet used in Croatia's or Switzerland's versions)
+- Status: **not started**
