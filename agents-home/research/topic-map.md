@@ -1553,7 +1553,9 @@ above.
   (4 entries, same as Austria, France and Spain).
 - Suggested page type: new FAQ entry on the existing Germany page (chef/dietary-accommodation
   angle, same pattern as Croatia, Switzerland and the Austria entry above)
-- Status: **not started**
+- Status: **published** — checker-approved 2026-12-20, see
+  `drafts/pages/germany-chef-dietary-faq.md` and the `[PUBLISHED TO PRODUCTION]` commit on `main`
+  from today.
 
 ## France: Does the Private Chef Handle Dietary Restrictions and Allergies?
 
