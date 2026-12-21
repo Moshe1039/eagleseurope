@@ -1577,4 +1577,7 @@ above.
 - Suggested page type: new FAQ entry on the existing France page (chef/dietary-accommodation
   angle, same pattern as Croatia, Switzerland, Austria and Germany above — consider naming kosher
   and halal explicitly, a detail not yet used in Croatia's or Switzerland's versions)
-- Status: **not started**
+- Status: **published** — checker-approved 2026-12-21, see
+  `drafts/pages/france-chef-dietary-faq.md` and the `[PUBLISHED TO PRODUCTION]` commit
+  (`de05f7a`) on `main` from today. Named kosher and halal explicitly per this entry's own
+  suggestion, phrased as "kosher-style or halal-style requests" to avoid implying certification.
