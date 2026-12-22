@@ -1581,3 +1581,73 @@ above.
   `drafts/pages/france-chef-dietary-faq.md` and the `[PUBLISHED TO PRODUCTION]` commit
   (`de05f7a`) on `main` from today. Named kosher and halal explicitly per this entry's own
   suggestion, phrased as "kosher-style or halal-style requests" to avoid implying certification.
+
+## Spain: Does the Private Chef Handle Dietary Restrictions and Allergies?
+
+**Added (2026-12-22) by the keyword-researcher fallback pass** — the topic map's only
+`not started` entry (the leadership-retreat FAQ) is still blocked on a human decision, now 55
+days running since 2026-10-28, so this pass restocked fresh entries rather than re-attempting it
+a fifty-fifth time. This re-checked `../src/countries.py` directly against all 9 countries' `faq`
+lists for the chef/dietary-accommodation FAQ pattern shipped so far for Croatia, Switzerland,
+Austria, Germany and France: **4 countries still lack it — Italy, Spain, Portugal and Greece**
+(confirmed by grepping "dietary" and "allerg" across the file — only those five existing FAQ
+entries match). Spain is picked first of the three entries added today because its `faq` list is
+the shortest of the four remaining (4 entries, versus 5 for Portugal, 6 for Greece and 6 for
+Italy) — the same shortest-list tie-break used repeatedly throughout this file. Portugal and
+Greece follow as the next two entries below; Italy remains available for a future pass since its
+six-region page already has its own distinct FAQ pattern (the narrowing-six-regions entry) and
+deserves the same individual attention when it's picked up.
+
+- Target audience: B2C
+- Why this topic: WebSearch on Spanish villa private-chef services (Fantasia Villas, Tripwix)
+  confirms the same industry-wide norm already used to justify Croatia's, Switzerland's,
+  Austria's, Germany's and France's versions of this FAQ — chefs cover vegetarian, vegan,
+  gluten-free, kosher and halal diets and various food allergies, gathered in a pre-arrival
+  consultation before the stay, not something any single Spain operator treats as unique. No
+  Spain-specific villa operator (searched alongside Mallorca, Ibiza, Andalusia and Costa Brava
+  listings) states a guarantee on this in writing on a destination page. Spain's existing FAQ list
+  (catered Mallorca confirmation, Ibiza suitability, bedroom-cost-dispute, choose-two-regions) has
+  no dietary-accommodation entry at all, unlike Croatia, Switzerland, Austria, Germany and France.
+- Suggested page type: new FAQ entry on the existing Spain page (chef/dietary-accommodation angle,
+  same pattern as Croatia, Switzerland, Austria, Germany and France above)
+- Status: **published** — checker-approved 2026-12-22, see
+  `drafts/pages/spain-chef-dietary-faq.md` and the `[PUBLISHED TO PRODUCTION]` commit (`ebccfe2`)
+  on `main` from today.
+
+## Portugal: Does the Private Chef Handle Dietary Restrictions and Allergies?
+
+**Added (2026-12-22) by the keyword-researcher fallback pass**, same reason as the Spain entry
+above.
+
+- Target audience: B2C
+- Why this topic: WebSearch on Algarve/Portugal villa private-chef services (The Real Algarve,
+  Take a Chef, Tripwix, and several individual chef listings) shows the same pattern again — menus
+  are built around dietary needs and allergies, gathered before arrival, treated as routine rather
+  than exceptional. No Portugal-specific operator states it as a guarantee across the Algarve,
+  Comporta, the Douro Valley or Sintra. Portugal's existing FAQ list (quinta-Douro confirmation,
+  Algarve-outside-summer timing, all-inclusive-vs-resort, itinerary-without-a-vote,
+  bedroom-cost-dispute) has no dietary-accommodation entry at all, the same gap already closed for
+  Croatia, Switzerland, Austria, Germany and France.
+- Suggested page type: new FAQ entry on the existing Portugal page (chef/dietary-accommodation
+  angle, same pattern as Croatia, Switzerland, Austria, Germany, France and the Spain entry above)
+- Status: **not started**
+
+## Greece: Does the Private Chef Handle Dietary Restrictions and Allergies?
+
+**Added (2026-12-22) by the keyword-researcher fallback pass**, same reason as the two entries
+above.
+
+- Target audience: B2C
+- Why this topic: WebSearch on Greek villa private-chef services (Fantasia Villas, Grecotel,
+  Emma Villas, several Crete-based chef listings) confirms the same pattern a fourth time — guests
+  are asked to flag allergies or preferences before booking, and chefs explicitly list vegan,
+  gluten-free, kosher-friendly and allergy-sensitive cooking as standard. No Greece-specific
+  operator (searched across Crete, the Cyclades, the Peloponnese and Corfu) states this as a
+  guarantee on a destination page. Greece's existing FAQ list (Crete chef, best island, Crete for
+  two couples, Cyclades ferry logistics, choose-two-regions, bedroom-cost-dispute) has no
+  dietary-accommodation entry at all, despite its very first FAQ already confirming a private chef
+  generally — the same gap already closed for Croatia, Switzerland, Austria, Germany and France.
+- Suggested page type: new FAQ entry on the existing Greece page (chef/dietary-accommodation
+  angle, same pattern as Croatia, Switzerland, Austria, Germany, France and the Spain and Portugal
+  entries above)
+- Status: **not started**
