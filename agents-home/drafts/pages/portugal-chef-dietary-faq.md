@@ -3,7 +3,7 @@ topic_map_entry: Portugal: Does the Private Chef Handle Dietary Restrictions and
 target_audience: B2C
 edit_type: faq_entry
 file_edited: ../src/countries.py
-status: pending_checker_review
+status: approved_and_published
 ---
 
 # Portugal — private chef dietary/allergy FAQ
