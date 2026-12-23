@@ -1630,7 +1630,8 @@ above.
   Croatia, Switzerland, Austria, Germany and France.
 - Suggested page type: new FAQ entry on the existing Portugal page (chef/dietary-accommodation
   angle, same pattern as Croatia, Switzerland, Austria, Germany, France and the Spain entry above)
-- Status: **not started**
+- Status: **drafted** — checker review pending, see
+  `drafts/pages/portugal-chef-dietary-faq.md`
 
 ## Greece: Does the Private Chef Handle Dietary Restrictions and Allergies?
 
