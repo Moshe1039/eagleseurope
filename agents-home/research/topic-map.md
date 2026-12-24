@@ -1652,4 +1652,6 @@ above.
 - Suggested page type: new FAQ entry on the existing Greece page (chef/dietary-accommodation
   angle, same pattern as Croatia, Switzerland, Austria, Germany, France and the Spain and Portugal
   entries above)
-- Status: **not started**
+- Status: **published** — checker-approved 2026-12-24, see `drafts/pages/greece-chef-dietary-faq.md`
+  and the `[PUBLISHED TO PRODUCTION]` commit (`e6f14a7`) on `main` from today. Greece was the last
+  of the nine country pages still missing this FAQ.
