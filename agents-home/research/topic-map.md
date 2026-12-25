@@ -1655,3 +1655,67 @@ above.
 - Status: **published** — checker-approved 2026-12-24, see `drafts/pages/greece-chef-dietary-faq.md`
   and the `[PUBLISHED TO PRODUCTION]` commit (`e6f14a7`) on `main` from today. Greece was the last
   of the nine country pages still missing this FAQ.
+
+---
+
+**Added (2026-12-25) by the keyword-researcher fallback pass.** With the chef/dietary gap now
+closed on all nine country pages (Italy through Germany), today's pass read `../src/countries.py`
+in full again to find the next real gap rather than repeat an exhausted pattern, then ran
+WebSearch against current competitor and corporate-retreat sources. The one "not started" entry
+already on this file (the villa-vs-hotel B2B entry below) stays blocked on a human call about
+which country it belongs on, so it wasn't re-attempted; these three new entries don't overlap it.
+
+## Germany: Can a Leadership Offsite Trust the WiFi for Calls Back to the Office?
+
+- Target audience: B2B
+- Why this topic: WebSearch on 2026 corporate-retreat-villa guides (Avantstay's corporate retreat
+  booking guide, The Thinking Traveller's "luxury corporate retreats" collection, teamout.com's
+  "Best Corporate Retreat Venues in Europe for 2026") converges on one practical worry above all
+  others for a villa-based offsite: whether the property's internet can actually carry a full day
+  of video calls, screen-sharing and cloud tools for the whole group, not just browsing. None of
+  these are Eagle's-Europe-specific, and none address it as a pre-booking confirmation step rather
+  than a property spec sheet claim. Germany's page already has a business-adjacent framing in its
+  own intro ("Germany surprises groups who expect only cities") but, unlike Switzerland (which has
+  the "can a company book..." FAQ, published 2026-10-27), has no B2B FAQ at all yet — and
+  Switzerland's existing entry answers a different question (can a company book at all) than this
+  one (can the group actually work from there). This is a connectivity/working-logistics angle,
+  not a duplicate.
+- Suggested page type: new FAQ entry on the existing Germany page (B2B leadership-offsite angle,
+  framed the same provable way as the existing dietary-accommodation FAQs — what Eagle's Europe
+  confirms before booking, not an unverified claim about any specific villa's WiFi speed)
+- Status: **drafted** — see `drafts/pages/germany-corporate-wifi-faq.md`, pending checker review.
+
+## Austria: Winter Offsite — Can a Leadership Team Ski and Still Get a Full Work Day In?
+
+- Target audience: B2B
+- Why this topic: The same corporate-retreat research (teamout.com, bizbash's "How to Plan a
+  Better Corporate Retreat" piece) repeatedly pairs winter offsites with working-ski-week formats
+  — a team splits days between slope time and a working block, which only works logistically in a
+  catered chalet with its own kitchen and quiet rooms, not a hotel. Austria's Tyrol region already
+  has strong ski-week B2C copy (the existing dietary FAQ even calls out "a catered ski week in
+  Tyrol" specifically) but, like Germany before this pass, has zero B2B presence despite being
+  exactly the kind of catered-chalet-in-ski-season setup this search pattern describes. This
+  mirrors the Germany entry above in audience and connectivity angle but is grounded in the
+  winter/ski-week framing specific to Austria, not a copy-paste of the Germany entry.
+- Suggested page type: new FAQ entry on the existing Austria page (B2B winter-offsite angle)
+- Status: not started
+
+## Croatia: How Many Couples Actually Fit, and What's the Shortest Trip Worth Booking?
+
+- Target audience: B2C
+- Why this topic: WebSearch on large-villa-group operators (James Villas' "villas for large
+  groups," Simpson Travel's large-villa pages, Isle Blue's minimum-stay FAQ) shows two questions
+  recur constantly for a multi-couple group: how many couples a property actually sleeps, and
+  whether a short trip is even bookable or everything has a long minimum stay. Across all nine
+  `../src/countries.py` pages, only one FAQ (Greece's Crete entry, "Is a Crete exclusive private
+  resort worth it for just two couples?") touches this at all, and it answers only the small-group
+  half of the question for one region. Croatia's existing FAQ list (general suitability, boat day,
+  group-payment, dietary, pick-two-regions-without-a-vote) has nothing on sizing or trip length,
+  and Croatia's own regions (Dalmatian Coast, Hvar, Istria) already describe properties ranging
+  from an intimate stay to a large group, making it a natural fit to generalize this answer beyond
+  Crete.
+- Suggested page type: new FAQ entry on the existing Croatia page (group-size/trip-length
+  matching angle — framed as "tell us your numbers and dates, we match the exclusive private
+  resort," not a specific invented bedroom count or minimum-night number, since no agent has a
+  real figure to cite)
+- Status: not started
