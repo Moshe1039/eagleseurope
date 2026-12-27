@@ -1683,7 +1683,14 @@ which country it belongs on, so it wasn't re-attempted; these three new entries 
 - Suggested page type: new FAQ entry on the existing Germany page (B2B leadership-offsite angle,
   framed the same provable way as the existing dietary-accommodation FAQs — what Eagle's Europe
   confirms before booking, not an unverified claim about any specific villa's WiFi speed)
-- Status: **drafted** — see `drafts/pages/germany-corporate-wifi-faq.md`, pending checker review.
+- Status: **published** — checker-approved 2026-12-25, see
+  `drafts/pages/germany-corporate-wifi-faq.md` and the `[PUBLISHED TO PRODUCTION]` commit
+  (`fa54be7`) on `main` from that day. **Bookkeeping correction (2026-12-27):** this entry was
+  left at `drafted — pending checker review` after it actually published on 2026-12-25 — the
+  commit and that day's report both confirm it went live same-day, and the FAQ is live in
+  `src/countries.py`'s Germany `faq` list today. Fixed here so this pass doesn't duplicate work
+  on an already-published entry (same recurring bookkeeping slip as Algarve, Crete, Lake Como,
+  Dalmatian Coast and Greece earlier).
 
 ## Austria: Winter Offsite — Can a Leadership Team Ski and Still Get a Full Work Day In?
 
@@ -1698,7 +1705,9 @@ which country it belongs on, so it wasn't re-attempted; these three new entries 
   mirrors the Germany entry above in audience and connectivity angle but is grounded in the
   winter/ski-week framing specific to Austria, not a copy-paste of the Germany entry.
 - Suggested page type: new FAQ entry on the existing Austria page (B2B winter-offsite angle)
-- Status: not started
+- Status: **published** — checker-approved 2026-12-27, see
+  `drafts/pages/austria-winter-offsite-ski-work-faq.md` and the `[PUBLISHED TO PRODUCTION]`
+  commit (`8e353f5`) on `main` from today.
 
 ## Croatia: How Many Couples Actually Fit, and What's the Shortest Trip Worth Booking?
 
