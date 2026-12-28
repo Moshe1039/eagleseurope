@@ -1727,4 +1727,6 @@ which country it belongs on, so it wasn't re-attempted; these three new entries 
   matching angle — framed as "tell us your numbers and dates, we match the exclusive private
   resort," not a specific invented bedroom count or minimum-night number, since no agent has a
   real figure to cite)
-- Status: not started
+- Status: **published** — checker-approved 2026-12-28, see
+  `drafts/pages/croatia-group-size-trip-length-faq.md` and the `[PUBLISHED TO PRODUCTION]` commit
+  (`d4f94c6`) on `main` from today.
