@@ -3,7 +3,7 @@ topic_map_entry: "Italy: Does the Private Chef Handle Dietary Restrictions and A
 target_audience: B2C
 edit_type: faq_entry
 file_edited: ../src/countries.py
-status: pending_checker_review
+status: approved_published
 ---
 
 # Italy dietary/allergy FAQ

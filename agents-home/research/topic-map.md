@@ -1730,3 +1730,65 @@ which country it belongs on, so it wasn't re-attempted; these three new entries 
 - Status: **published** — checker-approved 2026-12-28, see
   `drafts/pages/croatia-group-size-trip-length-faq.md` and the `[PUBLISHED TO PRODUCTION]` commit
   (`d4f94c6`) on `main` from today.
+
+## Italy: Does the Private Chef Handle Dietary Restrictions and Allergies?
+
+- Target audience: B2C
+- Why this topic: a direct re-read of `../src/countries.py` (not WebSearch this time — the gap
+  is visible in the file itself) shows the "Can your private chef handle allergies or dietary
+  restrictions" FAQ has now been published for all eight other countries — France, Spain,
+  Portugal, Greece, Croatia, Switzerland, Austria and Germany — but **not Italy**, which still
+  has only six FAQ entries (chef/Tuscany, best region, Puglia group-payment, Tuscany bedroom
+  organizing, booking lead time, narrowing six regions) and none of them mention dietary needs or
+  allergies at all. Italy is the single most-requested destination per its own intro copy
+  ("Tuscany... our most requested journey"), so this is the highest-value remaining gap in the
+  whole dietary-FAQ rollout, not a new angle — it is finishing a pattern already checker-approved
+  eight times elsewhere.
+- Suggested page type: new FAQ entry on the existing Italy page, matching the exact
+  question/answer pattern already live on the other eight country pages (gather dietary needs
+  before arrival, chef plans every meal around them, name an Italy-specific dish or two the chef
+  would be working around — e.g. the fresh pasta/market-vegetable language already in Italy's own
+  `"table"` field — rather than reusing another country's wording verbatim)
+- Status: **published** — checker-approved 2026-12-29, see
+  `drafts/pages/italy-dietary-faq.md` and the `[PUBLISHED TO PRODUCTION]` commit (`66e95f8`) on
+  `main` from today.
+
+## Italy: Can a Leadership Team Book a Tuscany or Amalfi Exclusive Private Resort for a Corporate Offsite?
+
+- Target audience: B2B
+- Why this topic: WebSearch on corporate-retreat villa providers turned up multiple operators
+  already marketing Italy specifically for this: TuscanyNowAndMore's "Top 5 Villas in Italy for
+  Team Building Retreats, Company Reunions & Corporate Conferences," Italy Prestige's dedicated
+  "Company Events & Retreats in Italy" page, and The Thinking Traveller's "luxury corporate
+  retreats" collection built around villas in Italy, Greece and Corsica — confirming real demand
+  for exactly this framing in Italy. Despite that, Italy's own FAQ list in `../src/countries.py`
+  has zero B2B content, while three other countries already have one each: Switzerland ("Can a
+  company book one of your exclusive private resorts for a leadership team offsite"), Austria
+  ("Can a leadership team split a winter offsite... between skiing and an actual work day"), and
+  Germany ("...reliable WiFi for calls back to the office"). Italy — the single most-requested
+  B2C destination, per its own intro — is a natural, high-visibility country to extend this
+  established pattern to next, using the same "privacy, no shared hotel lobby, one all-inclusive
+  price" structure already approved for the other three, not a copy-paste of any one of them.
+- Suggested page type: new FAQ entry on the existing Italy page (B2B angle, echoing the
+  all-inclusive-price/no-shared-lobby structure already live for Switzerland/Austria/Germany, but
+  grounded in Italy's own regions rather than reused wording)
+- Status: not started
+
+## Greece: How Many Couples Actually Fit, and What's the Shortest Trip Worth Booking?
+
+- Target audience: B2C
+- Why this topic: this generalizes the same gap identified for Croatia on 2026-12-28 (James
+  Villas' "villas for large groups," Simpson Travel's large-villa pages, Isle Blue's minimum-stay
+  FAQ — group size and minimum trip length recur constantly as organizer questions) to Greece,
+  where the gap is only *partly* filled: Crete has one FAQ ("Is a Crete exclusive private resort
+  worth it for just two couples?") that answers the small-group half for one region only, and
+  nothing in Greece's FAQ list addresses the Cyclades, Peloponnese or Corfu, or the shortest-trip
+  question at all. Greece's own regions already span the same range as Croatia's — Crete alone
+  runs from "an intimate home for two couples up to space for a full group" per the existing
+  Crete FAQ — making a general, Croatia-style "tell us your numbers and dates, we match the
+  resort" FAQ a natural fit across all four Greek regions, not a duplicate of the Crete-specific
+  entry already there.
+- Suggested page type: new FAQ entry on the existing Greece page (group-size/trip-length matching
+  angle, generalized across Crete, the Cyclades, the Peloponnese and Corfu — framed as "tell us
+  your numbers and dates," no invented bedroom count or minimum-night figure)
+- Status: not started
