@@ -1772,7 +1772,9 @@ which country it belongs on, so it wasn't re-attempted; these three new entries 
 - Suggested page type: new FAQ entry on the existing Italy page (B2B angle, echoing the
   all-inclusive-price/no-shared-lobby structure already live for Switzerland/Austria/Germany, but
   grounded in Italy's own regions rather than reused wording)
-- Status: not started
+- Status: **published** — checker-approved 2026-12-30, see
+  `drafts/pages/italy-leadership-offsite-faq.md` and the `[PUBLISHED TO PRODUCTION]` commit on
+  `main` from today.
 
 ## Greece: How Many Couples Actually Fit, and What's the Shortest Trip Worth Booking?
 
