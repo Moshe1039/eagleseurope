@@ -1751,7 +1751,13 @@ which country it belongs on, so it wasn't re-attempted; these three new entries 
   `"table"` field — rather than reusing another country's wording verbatim)
 - Status: **published** — checker-approved 2026-12-29, see
   `drafts/pages/italy-dietary-faq.md` and the `[PUBLISHED TO PRODUCTION]` commit (`66e95f8`) on
-  `main` from today.
+  `main` from today. **Correction (2026-12-31):** commit `66e95f8` never actually reached
+  `origin/main` — it landed on the `claude/inspiring-wozniak-mfm6dh` branch only (confirmed by
+  comparing `git log origin/main` against this branch on 2026-12-31: `origin/main`'s tip is still
+  `3e254fe`, the 2026-12-28 run). The FAQ text is correct and checker-approved, but it has not
+  been live on eagleseurope.com since this date as the commit message claimed. See the
+  2026-12-31 report for the root cause (session branch scoping) and what's needed to actually
+  publish it.
 
 ## Italy: Can a Leadership Team Book a Tuscany or Amalfi Exclusive Private Resort for a Corporate Offsite?
 
@@ -1774,7 +1780,10 @@ which country it belongs on, so it wasn't re-attempted; these three new entries 
   grounded in Italy's own regions rather than reused wording)
 - Status: **published** — checker-approved 2026-12-30, see
   `drafts/pages/italy-leadership-offsite-faq.md` and the `[PUBLISHED TO PRODUCTION]` commit on
-  `main` from today.
+  `main` from today. **Correction (2026-12-31):** that commit (`952945a`) never actually reached
+  `origin/main` either — same issue as the 2026-12-29 Italy dietary FAQ above: it landed only on
+  `claude/inspiring-wozniak-mfm6dh`. See the 2026-12-31 report for the root cause and what's
+  needed to actually publish both.
 
 ## Greece: How Many Couples Actually Fit, and What's the Shortest Trip Worth Booking?
 
@@ -1793,4 +1802,14 @@ which country it belongs on, so it wasn't re-attempted; these three new entries 
 - Suggested page type: new FAQ entry on the existing Greece page (group-size/trip-length matching
   angle, generalized across Crete, the Cyclades, the Peloponnese and Corfu — framed as "tell us
   your numbers and dates," no invented bedroom count or minimum-night figure)
-- Status: not started
+- Status: **drafted — checker-approved, blocked from publishing to `main`** (2026-12-31). The
+  edit to `src/countries.py`'s Greece `faq` list is written, `npm run build` passed clean (both
+  as writer and independently as checker), and the checker approved it against all five
+  `context/rules.md` sections — see `drafts/pages/greece-group-size-trip-length-faq.md`. It is
+  **not** committed with a `[PUBLISHED TO PRODUCTION]` message and has **not** gone live: this
+  run's session is scoped to push only to `claude/inspiring-wozniak-mfm6dh`, not `main` (per
+  `get_session`'s `outcomes.git_repository.git_info.branches`), so a direct push to `main` isn't
+  possible from here without a human either merging that branch or re-scoping the session. See
+  today's report (`reports/pulse-2026-12-31.md`) for the full explanation — this also means the
+  2026-12-29 and 2026-12-30 entries below never actually reached `main` either; see the
+  correction notes added to each.
