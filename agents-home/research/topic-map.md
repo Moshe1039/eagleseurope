@@ -1793,4 +1793,6 @@ which country it belongs on, so it wasn't re-attempted; these three new entries 
 - Suggested page type: new FAQ entry on the existing Greece page (group-size/trip-length matching
   angle, generalized across Crete, the Cyclades, the Peloponnese and Corfu — framed as "tell us
   your numbers and dates," no invented bedroom count or minimum-night figure)
-- Status: not started
+- Status: **published** — checker-approved 2027-01-01, see
+  `drafts/pages/greece-group-size-trip-length-faq.md` and the `[PUBLISHED TO PRODUCTION]` commit
+  (`9f30084`) on `main` from today.
